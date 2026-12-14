@@ -40,8 +40,8 @@ namespace SendEmailApi.Services
                 );
 
             smtp.Send(email);
-
             smtp.Disconnect(true);
+
         }
     }
 }
